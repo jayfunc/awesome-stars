@@ -288,6 +288,7 @@
 
 ## Kotlin 
 
+- [feice11/mochi-compose](https://github.com/feice11/mochi-compose) - Jetpack Compose components with iOS-style motion, G2 continuous corners and an AGSL liquid glass.
 - [6xingyv/accompanist-lyrics-ui](https://github.com/6xingyv/accompanist-lyrics-ui) - The state-of-the-art karaoke lyrics composable
 - [6xingyv/accompanist-lyrics-core](https://github.com/6xingyv/accompanist-lyrics-core) - A lyrics parsing, converting, exporting library for Kotlin
 - [1372Slash/Zenith](https://github.com/1372Slash/Zenith) - A Material Design 3 Expressive Digital Wellbeing App
