@@ -228,6 +228,7 @@
 
 ## android 
 
+- [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
 - [feice11/mochi-compose](https://github.com/feice11/mochi-compose) - Jetpack Compose components with iOS-style motion, G2 continuous corners and an AGSL liquid glass.
 - [1372Slash/Zenith](https://github.com/1372Slash/Zenith) - A Material Design 3 Expressive Digital Wellbeing App
 - [nyas1/Material-You-app-list](https://github.com/nyas1/Material-You-app-list) - 🍦 A well organized & frequently updated collection of apps that support material you design.
@@ -698,6 +699,7 @@
 
 ## ios 
 
+- [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
 - [feice11/mochi-compose](https://github.com/feice11/mochi-compose) - Jetpack Compose components with iOS-style motion, G2 continuous corners and an AGSL liquid glass.
 - [terrakok/kmp-awesome](https://github.com/terrakok/kmp-awesome) - An awesome list that curates the best Kotlin Multiplatform libraries, tools and more.
 - [patrykandpatrick/vico](https://github.com/patrykandpatrick/vico) - A powerful and extensible chart library for Compose Multiplatform.
@@ -930,6 +932,8 @@
 
 ## others 
 
+- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.
+- [AUK9527/Are-u-ok](https://github.com/AUK9527/Are-u-ok) - 
 - [marconvcm/sony-device-center](https://github.com/marconvcm/sony-device-center) - Control your Sony headphones — Noise Cancelling, Ambient Sound, EQ, DSEE & battery — from Linux. Open-source, no phone needed.
 - [LightRill/OriPet](https://github.com/LightRill/OriPet) - Windows 的非官方《奥日》桌面宠物 / An unofficial Ori desktop pet for Windows
 - [Off-World-Live/obs-spout2-plugin](https://github.com/Off-World-Live/obs-spout2-plugin) - A Plugin for OBS Studio to enable Spout2 (https://github.com/leadedge/Spout2) input / output
