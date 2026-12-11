@@ -141,6 +141,8 @@
 
 ## C++ 
 
+- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.
+- [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
 - [marconvcm/sony-device-center](https://github.com/marconvcm/sony-device-center) - Control your Sony headphones — Noise Cancelling, Ambient Sound, EQ, DSEE & battery — from Linux. Open-source, no phone needed.
 - [ffmpeginteropx/FFmpegInteropX](https://github.com/ffmpeginteropx/FFmpegInteropX) - FFmpeg decoding library for Windows 10 UWP and WinUI 3 Apps
 - [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) - An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.
@@ -324,6 +326,7 @@
 
 ## Others 
 
+- [AUK9527/Are-u-ok](https://github.com/AUK9527/Are-u-ok) - 
 - [LightRill/OriPet](https://github.com/LightRill/OriPet) - Windows 的非官方《奥日》桌面宠物 / An unofficial Ori desktop pet for Windows
 - [nyas1/Material-You-app-list](https://github.com/nyas1/Material-You-app-list) - 🍦 A well organized & frequently updated collection of apps that support material you design.
 - [zDyant/Vision-Cursor](https://github.com/zDyant/Vision-Cursor) - Clean cursor inspired by Windows 11 style
