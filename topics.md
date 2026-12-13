@@ -932,7 +932,6 @@
 
 ## others 
 
-- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.
 - [PaidaxingTuT/heybox-video](https://github.com/PaidaxingTuT/heybox-video) - 小黑盒视频解析工具
 - [AUK9527/Are-u-ok](https://github.com/AUK9527/Are-u-ok) - 
 - [marconvcm/sony-device-center](https://github.com/marconvcm/sony-device-center) - Control your Sony headphones — Noise Cancelling, Ambient Sound, EQ, DSEE & battery — from Linux. Open-source, no phone needed.
