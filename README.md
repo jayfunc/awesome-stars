@@ -16,6 +16,7 @@
 - [Dart](#dart)
 - [GDShader](#gdshader)
 - [Go](#go)
+- [HLSL](#hlsl)
 - [HTML](#html)
 - [Inno Setup](#inno-setup)
 - [Java](#java)
@@ -205,6 +206,10 @@
 - [microsoft/TypeScript](https://github.com/microsoft/TypeScript) - TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
 - [v2ray/v2ray-core](https://github.com/v2ray/v2ray-core) - A platform for building proxies to bypass network restrictions.
 - [v2fly/v2ray-core](https://github.com/v2fly/v2ray-core) - A platform for building proxies to bypass network restrictions.
+
+## HLSL 
+
+- [Blinue/Magpie](https://github.com/Blinue/Magpie) - A general-purpose window upscaler for Windows 10/11.
 
 ## HTML 
 
