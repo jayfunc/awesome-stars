@@ -157,6 +157,7 @@
 - [tailwindcss](#tailwindcss)
 - [tensorflow](#tensorflow)
 - [text-to-speech](#text-to-speech)
+- [tiktok](#tiktok)
 - [twitter](#twitter)
 - [typescript](#typescript)
 - [ui](#ui)
@@ -1291,6 +1292,10 @@
 
 - [babysor/UniversalThroat](https://github.com/babysor/UniversalThroat) - 🚀 Mock a throat to speak, in real-time
 - [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) - Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.
+
+## tiktok 
+
+- [imputnet/cobalt](https://github.com/imputnet/cobalt) - best way to save what you love
 
 ## twitter 
 
