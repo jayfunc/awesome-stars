@@ -169,6 +169,7 @@
 - [v2ray](#v2ray)
 - [vibe-coding](#vibe-coding)
 - [video](#video)
+- [video-generation](#video-generation)
 - [visualization](#visualization)
 - [vpn](#vpn)
 - [vscode](#vscode)
@@ -955,6 +956,7 @@
 
 ## others 
 
+- [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) - HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
 - [PaidaxingTuT/heybox-video](https://github.com/PaidaxingTuT/heybox-video) - 小黑盒视频解析工具
 - [AUK9527/Are-u-ok](https://github.com/AUK9527/Are-u-ok) - 
 - [marconvcm/sony-device-center](https://github.com/marconvcm/sony-device-center) - Control your Sony headphones — Noise Cancelling, Ambient Sound, EQ, DSEE & battery — from Linux. Open-source, no phone needed.
@@ -1378,6 +1380,10 @@
 - [remotion-dev/github-unwrapped](https://github.com/remotion-dev/github-unwrapped) - Your coding year in review
 - [imputnet/cobalt](https://github.com/imputnet/cobalt) - best way to save what you love
 - [nadermx/backgroundremover](https://github.com/nadermx/backgroundremover) - Background Remover lets you Remove Background from images and video using AI with a simple command line interface that is free and open source.
+
+## video-generation 
+
+- [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) 
 
 ## visualization 
 
