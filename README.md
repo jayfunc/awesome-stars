@@ -52,6 +52,7 @@
 
 ## C 
 
+- [strobejb/winspy](https://github.com/strobejb/winspy) - WinSpy++
 - [acidanthera/OpenCorePkg](https://github.com/acidanthera/OpenCorePkg) - OpenCore bootloader
 - [vecpeng/riscv-pke](https://github.com/vecpeng/riscv-pke) - 华中科技大学操作系统实验 riscv-pke
 - [RT-Thread/RT-AK](https://github.com/RT-Thread/RT-AK) - RT-Thread AI Kit
@@ -256,6 +257,7 @@
 
 ## JavaScript 
 
+- [proclus381/folio](https://github.com/proclus381/folio) - 
 - [saadeghi/daisyui](https://github.com/saadeghi/daisyui) - 🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library
 - [vernesong/OpenClash](https://github.com/vernesong/OpenClash) - A Clash Client For OpenWrt
 - [youhunwl/TVAPP](https://github.com/youhunwl/TVAPP) - 收集全网 Android TV电视盒子应用，涵盖影视、直播、K歌、工具、游戏等类型，整理优质APK资源，支持便捷下载与自动更新。提供安全验证、分类索引与兼容性标注，助力用户打造家庭影音娱乐中心！              ✅ TVBox/影视仓等影音壳接口配置源。
@@ -462,6 +464,7 @@
 
 ## TypeScript 
 
+- [winuihub/winonweb](https://github.com/winuihub/winonweb) - WinUI 3 controls for the web: design tokens, web components, and React and Vue packages. Not affiliated with Microsoft.
 - [chthollyphile/folia-major](https://github.com/chthollyphile/folia-major) - 专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics.
 - [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) 
 - [NapukettoDev/Napuketto](https://github.com/NapukettoDev/Napuketto) - 基于客户端原生模块的机器人框架，对外提供多个协议接口
