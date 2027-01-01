@@ -104,6 +104,7 @@
 - [markdown](#markdown)
 - [material-design](#material-design)
 - [mcp](#mcp)
+- [mcp-server](#mcp-server)
 - [microsoft](#microsoft)
 - [mobile](#mobile)
 - [music](#music)
@@ -358,7 +359,6 @@
 - [reactiveui/refit](https://github.com/reactiveui/refit) - The automatic type-safe REST library for .NET. Refit turns a REST API into a C# interface and generates the HttpClient implementation, with support for HttpClientFactory, pluggable serializers and a t
 - [shadowsocks/shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) - A C# port of shadowsocks
 - [JamesNK/Newtonsoft.Json](https://github.com/JamesNK/Newtonsoft.Json) - Json.NET is a popular high-performance JSON framework for .NET
-- [studyzy/imewlconverter](https://github.com/studyzy/imewlconverter) - ”深蓝词库转换“ 一款开源免费的输入法词库转换程序
 
 ## chatbot 
 
@@ -516,6 +516,7 @@
 
 ## developer-tools 
 
+- [strobejb/winspy](https://github.com/strobejb/winspy) - WinSpy++
 - [muety/wakapi](https://github.com/muety/wakapi) - 📊 A minimalist, self-hosted WakaTime-compatible backend for coding statistics
 - [DevToys-app/DevToys](https://github.com/DevToys-app/DevToys) - A Swiss Army knife for developers.
 - [files-community/Files](https://github.com/files-community/Files) - A modern file manager that helps users organize their files and folders.
@@ -572,6 +573,7 @@
 
 ## electron 
 
+- [winuihub/winonweb](https://github.com/winuihub/winonweb) - WinUI 3 controls for the web: design tokens, web components, and React and Vue packages. Not affiliated with Microsoft.
 - [hovancik/stretchly](https://github.com/hovancik/stretchly) - The break time reminder app
 - [notable/notable](https://github.com/notable/notable) - The Markdown-based note-taking app that doesn't suck.
 - [atom/atom](https://github.com/atom/atom) - :atom: The hackable text editor
@@ -872,6 +874,10 @@
 - [langgenius/dify](https://github.com/langgenius/dify) - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb
 - [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
 
+## mcp-server 
+
+- [babysor/UniversalThroat](https://github.com/babysor/UniversalThroat) - A voice you can play — real-time 3D physical vocal tract in Rust & WASM.
+
 ## microsoft 
 
 - [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) - Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.
@@ -956,6 +962,7 @@
 
 ## others 
 
+- [proclus381/folio](https://github.com/proclus381/folio) - 
 - [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) - HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
 - [PaidaxingTuT/heybox-video](https://github.com/PaidaxingTuT/heybox-video) - 小黑盒视频解析工具
 - [AUK9527/Are-u-ok](https://github.com/AUK9527/Are-u-ok) - 
@@ -1184,6 +1191,7 @@
 
 ## react 
 
+- [winuihub/winonweb](https://github.com/winuihub/winonweb) - WinUI 3 controls for the web: design tokens, web components, and React and Vue packages. Not affiliated with Microsoft.
 - [chthollyphile/folia-major](https://github.com/chthollyphile/folia-major) - 专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics.
 - [remotion-dev/remotion](https://github.com/remotion-dev/remotion) - 🎥      Make videos programmatically with React
 - [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas) - Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts.
@@ -1222,6 +1230,7 @@
 - [nohackjustnoobb/media-remote](https://github.com/nohackjustnoobb/media-remote) - A bindings library for Apple's private framework, MediaRemote.
 - [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
 - [tranxuanthang/lrclib](https://github.com/tranxuanthang/lrclib) - LRCLIB server written in Rust with Axum and SQLite3 database
+- [studyzy/imewlconverter](https://github.com/studyzy/imewlconverter) - ”深蓝词库转换“ 一款开源免费的输入法词库转换程序
 
 ## sass 
 
@@ -1403,6 +1412,7 @@
 
 ## vue 
 
+- [winuihub/winonweb](https://github.com/winuihub/winonweb) - WinUI 3 controls for the web: design tokens, web components, and React and Vue packages. Not affiliated with Microsoft.
 - [PanJiaChen/vue-element-admin](https://github.com/PanJiaChen/vue-element-admin) - :tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin
 - [zxwk1998/vue-admin-better](https://github.com/zxwk1998/vue-admin-better) - 🎉 vue admin,vue3 admin,vue3.0 admin,vue后台管理,vue-admin,vue3.0-admin,admin,vue-admin,vue-element-admin,ant-design,vab admin pro,vab admin plus,vue admin plus,vue admin pro
 - [iview/iview-admin](https://github.com/iview/iview-admin) - Vue 2.0 admin management system template based on iView
@@ -1423,6 +1433,7 @@
 
 ## web-components 
 
+- [winuihub/winonweb](https://github.com/winuihub/winonweb) - WinUI 3 controls for the web: design tokens, web components, and React and Vue packages. Not affiliated with Microsoft.
 - [material-components/material-web](https://github.com/material-components/material-web) - Material Design Web Components
 
 ## webapp 
@@ -1477,6 +1488,7 @@
 
 ## windows-11 
 
+- [winuihub/winonweb](https://github.com/winuihub/winonweb) - WinUI 3 controls for the web: design tokens, web components, and React and Vue packages. Not affiliated with Microsoft.
 - [lepoco/wpfui](https://github.com/lepoco/wpfui) - WPF UI provides the Fluent experience in your known and loved WPF framework. Intuitive design, themes, navigation and new immersive controls. All natively and effortlessly.
 - [ffmpeginteropx/FFmpegInteropX](https://github.com/ffmpeginteropx/FFmpegInteropX) - FFmpeg decoding library for Windows 10 UWP and WinUI 3 Apps
 - [Ray-lea/Argus](https://github.com/Ray-lea/Argus) - 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
