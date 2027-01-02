@@ -239,6 +239,7 @@
 
 ## android 
 
+- [zhinea/tinydroid](https://github.com/zhinea/tinydroid) - An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 - [feice11/mochi-compose](https://github.com/feice11/mochi-compose) - Jetpack Compose components with iOS-style motion, G2 continuous corners and an AGSL liquid glass.
 - [1372Slash/Zenith](https://github.com/1372Slash/Zenith) - A Material Design 3 Expressive Digital Wellbeing App
@@ -581,6 +582,7 @@
 
 ## emulator 
 
+- [zhinea/tinydroid](https://github.com/zhinea/tinydroid) - An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
 - [copy/v86](https://github.com/copy/v86) - x86 PC emulator and x86-to-wasm JIT, running in the browser
 - [HerXayah/road-to-yuzu-without-switch](https://github.com/HerXayah/road-to-yuzu-without-switch) - This Repo explains how to install the Yuzu Switch Emulator without a Switch. Also works for Suyu
 - [bfirsh/jsnes](https://github.com/bfirsh/jsnes) - A JavaScript NES emulator.
@@ -876,7 +878,7 @@
 
 ## mcp-server 
 
-- [babysor/UniversalThroat](https://github.com/babysor/UniversalThroat) - A voice you can play — real-time 3D physical vocal tract in Rust & WASM.
+- [babysor/UniThroat](https://github.com/babysor/UniThroat) - Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.
 
 ## microsoft 
 
@@ -1224,8 +1226,9 @@
 
 ## rust 
 
+- [zhinea/tinydroid](https://github.com/zhinea/tinydroid) - An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
 - [Ray-lea/Argus](https://github.com/Ray-lea/Argus) - 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
-- [babysor/UniversalThroat](https://github.com/babysor/UniversalThroat) - A voice you can play — real-time 3D physical vocal tract in Rust & WASM.
+- [babysor/UniThroat](https://github.com/babysor/UniThroat) - Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.
 - [afeibukaixin/Lyrics-Plus](https://github.com/afeibukaixin/Lyrics-Plus) - An open-source, customizable macOS Lyrics Companion｜支持桌面歌词、菜单栏歌词、歌词窗口与 Dynamic Island，兼容 Apple Music、Spotify 及系统媒体播放器。
 - [nohackjustnoobb/media-remote](https://github.com/nohackjustnoobb/media-remote) - A bindings library for Apple's private framework, MediaRemote.
 - [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
@@ -1326,7 +1329,7 @@
 
 ## text-to-speech 
 
-- [babysor/UniversalThroat](https://github.com/babysor/UniversalThroat) - A voice you can play — real-time 3D physical vocal tract in Rust & WASM.
+- [babysor/UniThroat](https://github.com/babysor/UniThroat) - Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.
 - [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) - Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.
 
 ## tiktok 
